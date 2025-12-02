@@ -1,4 +1,6 @@
 numpy
 pandas
+matplotlib
+datetime
 streamlit
 mysql-connector-python
